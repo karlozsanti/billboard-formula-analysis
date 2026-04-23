@@ -1,0 +1,9 @@
+# Raw data files - too large for GitHub
+data/raw/
+
+# Virtual environment
+venv/
+
+# System files
+.DS_Store
+__pycache__/
